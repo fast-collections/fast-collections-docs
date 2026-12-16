@@ -1,0 +1,9 @@
+[book]
+title = "fast-collections"
+authors = ["Khabib Shakhbanov"]
+language = "en"
+
+[output.html]
+site-url = "/fast-collections-docs/"
+git-repository-url = "https://github.com/fast-collections/fast-collections"
+git-repository-icon = "fab-github"
