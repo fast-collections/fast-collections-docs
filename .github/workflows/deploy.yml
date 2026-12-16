@@ -2,10 +2,11 @@ name: Deploy mdBook to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - "src/**"
       - "book.toml"
+      - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
 permissions:
